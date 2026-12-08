@@ -12,7 +12,7 @@
   },
   "author": "Caio Cesar Pereira",
   "type": "commonjs",
-  "main": "src/index.js",
+  "main": "src/script.js",
   "scripts": {
     "clean": "rm -rf dist",
     "ready": "mkdir dist",
