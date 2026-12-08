@@ -2,6 +2,12 @@
   "name": "wddm126-final-project",
   "version": "1.0.0",
   "description": "WDDM 126 Final Project",
+  "keywords": [
+    "npm",
+    "package-management",
+    "wddm126"
+  ],
+  "license": "ISC",
   "homepage": "https://github.com/caiocsper/wddm126-final-project#readme",
   "bugs": {
     "url": "https://github.com/caiocsper/wddm126-final-project/issues"
@@ -20,8 +26,8 @@
     "build:css": "cleancss src/style.css -o dist/style.min.css",
     "build:js": "terser src/script.js -o dist/script.min.js",
     "build": "npm-run-all clean ready copy:html build:css build:js",
-    "start": "node",
-    "dev": "nodemon"
+    "start": "node src/script.js",
+    "dev": "nodemon src/script.js"
   },
   "devDependencies": {
     "clean-css-cli": "^5.6.3",
